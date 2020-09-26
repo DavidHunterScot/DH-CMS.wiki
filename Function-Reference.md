@@ -59,3 +59,45 @@ Determins if the current connection is secure using SSL or HTTPS or PORT 443.
 Returns the scheme for the current connection.
 
 **Returns:** `String` "https://" or "http://".
+
+## Action Functions
+
+### ADD ACTION
+
+`add_action( String $name, callable $function )`
+
+Prepares an action to be performed.
+
+**Param:** `String $name` The name of the action to add.
+
+**Param:** `callable $function` A callback for the action to perform.
+
+### DO ACTION
+
+`do_action( String $name )`
+
+Perform an action and call all callback functions.
+
+**Param:** `String $name` The name of the action to perform.
+
+### ACTION EXISTS
+
+`action_exists( String $name, callback $function = "" )`
+
+Determine if an action exists based on the name and the callback function.
+
+**Param:** String $name The name of the action to check.
+
+**Param:** callback $function (Optional) The callback function to check or blank to check if any exists.
+
+**Returns:** `boolean` A TRUE or FALSE indication of existence.
+
+### REMOVE ACTION
+
+`remove_action()`
+
+Remove an action that has already been registered.
+
+**Param:** `String $name` The name of the action to remove.
+
+**Param:** `String $function` `(Optional)` The callback function to remove from the action or blank for all.
