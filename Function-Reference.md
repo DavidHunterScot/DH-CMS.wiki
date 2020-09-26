@@ -160,6 +160,8 @@ Find the absolute path to any file within the theme root directory.
 
 Register a stylesheet for loading later. This will ensure only one of each stylesheet is loaded.
 
+Content-Type of file at path must be text/css.
+
 `TODO:` Add dependency support.
 
 **Param:** `String $id` The unique ID to register the style with, which also appears within the id attribute of the HTML link tag as "$id-css".
