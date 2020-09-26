@@ -178,6 +178,30 @@ Outputs a list of HTML Link tags with URLs to all registered stylesheet files.
 
 This function will echo out the result.
 
+### THEME REGISTER SCRIPT
+
+`theme_register_script( String $id, String $path, String $ver = "" )`
+
+Register a JavaScript file for loading later. This will ensure only one of each JavaScript file is loaded.
+
+Content-Type of file at path must be either text/javascript or application/javascript.
+
+`TODO:` Add dependency support.
+
+**Param:** `String $id` The unique ID to register the script with, which also appears within the id attribute of the script tag as "$id-js".
+
+**Param:** `String $path` The URL path to the JavaScript file to load.
+
+**Param:** `String $ver` `Optional` A version number to append to the URL as a query string ?ver=12345.
+
+### THEME OUTPUT SCRIPTS
+
+`theme_output_scripts()`
+
+Outputs a list of HTML Script tags with URLs to all registered JavaScript files.
+
+This function will echo out the result.
+
 ### THEME INITIALISATION
 
 `theme_init()`
