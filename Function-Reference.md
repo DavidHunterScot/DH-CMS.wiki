@@ -82,22 +82,22 @@ Perform an action and call all callback functions.
 
 ### ACTION EXISTS
 
-`action_exists( String $name, callback $function = "" )`
+`action_exists( String $name, callable $function = "" )`
 
 Determine if an action exists based on the name and the callback function.
 
-**Param:** String $name The name of the action to check.
+**Param:** `String $name` The name of the action to check.
 
-**Param:** callback $function (Optional) The callback function to check or blank to check if any exists.
+**Param:** `callable $function` `Optional` The callback function to check or blank to check if any exists.
 
 **Returns:** `boolean` A TRUE or FALSE indication of existence.
 
 ### REMOVE ACTION
 
-`remove_action()`
+`remove_action( String $name, callable $function = "" )`
 
 Remove an action that has already been registered.
 
 **Param:** `String $name` The name of the action to remove.
 
-**Param:** `String $function` `(Optional)` The callback function to remove from the action or blank for all.
+**Param:** `callable $function` `Optional` The callback function to remove from the action or blank for all.
