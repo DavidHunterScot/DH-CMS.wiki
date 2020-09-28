@@ -228,13 +228,25 @@ Perform the "theme_head" action.
 
 `theme_body_open()`
 
-Perform the "theme_body_open" action.
+Perform the "theme_body_open" and "theme_body_top" actions in that order.
+
+### THEME BODY TOP
+
+`theme_body_top()`
+
+Alias of `theme_body_open()`.
 
 ### THEME BODY CLOSE
 
 `theme_body_close()`
 
-Perform the "theme_body_close" action.
+Perform the "theme_body_close" and "theme_body_bottom" actions in that order.
+
+### THEME BODY BOTTOM
+
+`theme_body_bottom()`
+
+Alias of `theme_body_close()`.
 
 ### THEME URL
 
