@@ -208,6 +208,14 @@ This function will echo out the result.
 
 Intended to be used Internally, it initialises the current theme.
 
+### THEME META GENERATOR
+
+`theme_meta_generator()`
+
+Outputs a meta generator tag with DH-CMS info.
+
+**Param:** `String $support` A string for the feature to add support for.
+
 ### THEME ATTRIBUTION
 
 `theme_attribution()`
@@ -274,6 +282,16 @@ Generates the full URL to the theme.css file for the theme.
 
 **Returns:** `String` The full URL to theme.css.
 
+### THEME GENERATE PAGE TITLE
+
+`theme_generate_page_title( String $landing_page_title = "", bool $append_config_name = false )`
+
+Generates and returns a page title based on the requested path and optionally append the name in config.
+
+**Param:** `String $landing_page_title` `Optional` A title for the home/landing page of the site/app.
+**Param:** `bool $append_config_name` `Optional` Whether to automatically append the name as defined in config.
+**Returns:** `String` The generated page title.
+
 ### THEME TITLE TAG
 
 `theme_title_tag()`
@@ -287,3 +305,21 @@ Echos HTML title tags with the site name as defined in config file as "name".
 Adds support for a theme feature.
 
 **Param:** `String $support` A string for the feature to add support for.
+
+## IS ERROR 404
+
+`is_error_404()`
+
+Is the current request resulting in a 404 Not Found error?
+
+**Returns:** `boolean` TRUE or FALSE indication of 404 error.
+
+## IS NOT FOUND
+
+`is_not_found()`
+
+Is the current request resulting in a 404 Not Found error?
+
+Alias of `is_error_404()`.
+
+**Returns:** `boolean` TRUE or FALSE indication of 404 error.
