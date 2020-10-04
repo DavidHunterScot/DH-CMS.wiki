@@ -60,6 +60,15 @@ Returns the scheme for the current connection.
 
 **Returns:** `String` "https://" or "http://".
 
+### MARKDOWN
+
+`markdown( String $markdown )`
+
+Converts a Markdown formatted string into HTML.
+
+**Param:** `String $markdown` The markdown formatted string to convert.
+**Returns:** `String` The converted string as HTML.
+
 ## Action Functions
 
 ### ADD ACTION
