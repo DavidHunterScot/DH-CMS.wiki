@@ -67,6 +67,7 @@ Returns the scheme for the current connection.
 Converts a Markdown formatted string into HTML.
 
 **Param:** `String $markdown` The markdown formatted string to convert.
+
 **Returns:** `String` The converted string as HTML.
 
 ## Action Functions
