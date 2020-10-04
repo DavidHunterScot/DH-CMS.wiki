@@ -308,6 +308,28 @@ Adds support for a theme feature.
 
 **Param:** `String $support` A string for the feature to add support for.
 
+## THEME ADD BODY CLASS
+
+`theme_add_body_class( String $body_class )`
+
+Adds a body class to be loaded into the theme body tag.
+
+**Param** `String $body_class` The class to add. Multiple classes can be provided separated by a space.
+
+## THEME BODY CLASS
+
+`theme_body_class( String $raw_output = "" )`
+
+Performs the theme_body_class action to load in any class names for use in the body tag.
+
+Returns the list of classes as a space separeted string.
+An HTML class attribute will also be returned unless the optional string is provided.
+
+An empty string will be provided if class list is empty.
+
+**Param:** `String $raw_outout` `Optional` To be provided only if wishing raw output.
+**Returns:** `String` HTML class attribute prefixed by space with space separated class list, or raw space-separated class list, or empty string.
+
 ## IS ERROR 404
 
 `is_error_404()`
