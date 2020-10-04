@@ -289,7 +289,9 @@ Generates the full URL to the theme.css file for the theme.
 Generates and returns a page title based on the requested path and optionally append the name in config.
 
 **Param:** `String $landing_page_title` `Optional` A title for the home/landing page of the site/app.
+
 **Param:** `bool $append_config_name` `Optional` Whether to automatically append the name as defined in config.
+
 **Returns:** `String` The generated page title.
 
 ### THEME TITLE TAG
